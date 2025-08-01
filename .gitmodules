@@ -1,0 +1,6 @@
+[submodule "src/realsense-ros"]
+	path = src/realsense-ros
+	url = https://github.com/2603683633q/T265AndOrbslam3.git
+[submodule "src/ORB_SLAM3"]
+	path = src/ORB_SLAM3
+	url = https://github.com/2603683633q/T265AndOrbslam3.git
